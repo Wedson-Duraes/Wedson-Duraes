@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-labelledby="title desc">
+<title id="title">Wedson Durães</title><desc id="desc">Banner de perfil com retrato em arte ASCII e apresentação em um terminal.</desc>
+<defs>
+ <clipPath id="outer"><rect width="1180" height="610" rx="32"/></clipPath>
+ <clipPath id="art"><rect x="45" y="135" width="390" height="383" rx="13"/></clipPath>
+ <clipPath id="type"><rect x="520" y="286" width="276.91999999999996" height="34"><animate attributeName="width" values="0.00;12.04;24.08;36.12;48.16;60.20;72.24;84.28;96.32;108.36;120.40;132.44;144.48;156.52;168.56;180.60;192.64;204.68;216.72;228.76;240.80;252.84;264.88;276.92" keyTimes="0.00000;0.04348;0.08696;0.13043;0.17391;0.21739;0.26087;0.30435;0.34783;0.39130;0.43478;0.47826;0.52174;0.56522;0.60870;0.65217;0.69565;0.73913;0.78261;0.82609;0.86957;0.91304;0.95652;1.00000" calcMode="discrete" begin=".35s" dur="1.65s" fill="freeze"/></rect></clipPath>
+ <linearGradient id="ink"><stop stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#67e8f9;#a78bfa" dur="12s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#67e8f9"><animate attributeName="stop-color" values="#67e8f9;#34d399;#67e8f9" dur="12s" repeatCount="indefinite"/></stop></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#19243e"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+ <linearGradient id="scan" x2="0" y2="1"><stop stop-color="#67e8f9" stop-opacity="0"/><stop offset=".94" stop-color="#67e8f9" stop-opacity=".18"/><stop offset="1" stop-color="#67e8f9" stop-opacity=".55"/></linearGradient>
+ <linearGradient id="shine"><stop stop-color="#67e8f9" stop-opacity="0"/><stop offset=".5" stop-color="#67e8f9" stop-opacity=".55"/><stop offset="1" stop-color="#67e8f9" stop-opacity="0"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#a78bfa" stop-opacity=".19"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+ <radialGradient id="mint"><stop stop-color="#34d399" stop-opacity=".14"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#outer)" font-family="Consolas, Liberation Mono, monospace">
+ <rect width="1180" height="610" fill="#030712"/>
+ <ellipse cx="250" cy="297" rx="440" ry="335" fill="url(#halo)"><animateTransform attributeName="transform" type="translate" values="0 0;56 -32;0 0" dur="16s" repeatCount="indefinite"/></ellipse>
+ <ellipse cx="1040" cy="555" rx="415" ry="340" fill="url(#mint)"/>
+ <rect x="29" y="29" width="423" height="552" rx="23" fill="url(#glass)" stroke="#334565"/>
+ <rect x="478" y="29" width="673" height="552" rx="23" fill="url(#glass)" stroke="#334565"/>
+ <path d="M30 103H451 M479 103H1150" stroke="#334565"/>
+ <path d="M46 30H424 M498 30H1128" stroke="url(#shine)"><animate attributeName="opacity" values=".24;1;.24" dur="5s" repeatCount="indefinite"/></path>
+ <text x="58" y="76" font-size="18" fill="#a7b5cd">Retrato ASCII</text>
+ <circle cx="413" cy="69" r="4" fill="#34d399"><animate attributeName="opacity" values=".5;1;.5" dur="3s" repeatCount="indefinite"/></circle>
+ <rect x="45" y="135" width="390" height="383" rx="13" fill="#030712" fill-opacity=".45" stroke="#334565"/>
+ <g clip-path="url(#art)">
+  <ellipse cx="240" cy="325" rx="204" ry="200" fill="url(#halo)"/>
+  <g fill="url(#ink)" font-size="13" xml:space="preserve">
+   <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="6.5s" repeatCount="indefinite"/>
+   <text x="127.44000000000001" y="170">           .,:irssXXXssri:,.<animate attributeName="opacity" from="0" to="1" dur=".38s" fill="freeze"/></text>
+   <text x="119.4" y="182.65">        .;rXXA22AAXXAA22AXXr;.<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.11422;1" dur="0.429s" fill="freeze"/></text>
+   <text x="115.38000000000001" y="195.3">      .:rXA2hMHHMMhh2AA22AAXr:.<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.20502;1" dur="0.478s" fill="freeze"/></text>
+   <text x="115.38000000000001" y="207.95">     ,sXA2hMH###9##HMMh22AAXXr;<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.27894;1" dur="0.527s" fill="freeze"/></text>
+   <text x="111.36000000000001" y="220.6">    ,rXA2hMH###99###HHMh2AAAXXr;<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.34028;1" dur="0.576s" fill="freeze"/></text>
+   <text x="107.34" y="233.25">   .sXA2hMH####999###HHMh2AAAXXs.<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.39200;1" dur="0.625s" fill="freeze"/></text>
+   <text x="107.34" y="245.9">   :XXA2hMH####999##HHMMhh2AAXXr:<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.43620;1" dur="0.674s" fill="freeze"/></text>
+   <text x="107.34" y="258.55">  .rXA2hMH###99##HMh22AAAAXAAXXs.<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.47441;1" dur="0.723s" fill="freeze"/></text>
+   <text x="107.34" y="271.2">  :sXA2hMHH##HMAAXsrrrrsXXA2AAXr:<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.50777;1" dur="0.772s" fill="freeze"/></text>
+   <text x="107.34" y="283.85">  ;sXA2hMHHHAAXrrrrrrssXXA22AAXr;<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.53715;1" dur="0.821s" fill="freeze"/></text>
+   <text x="107.34" y="296.5">  ;sXA2hMHMXsrrsssr;;rrXAXsX2AXr;<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.56322;1" dur="0.870s" fill="freeze"/></text>
+   <text x="107.34" y="309.15">  :sXA2hMHAr;s22hHr::sHh2r;sXAXr:<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.58651;1" dur="0.919s" fill="freeze"/></text>
+   <text x="107.34" y="321.8">  .rXA2hMHA:;ssXXs:,:sXXs;;XAAXs.<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.60744;1" dur="0.968s" fill="freeze"/></text>
+   <text x="107.34" y="334.45000000000005">   ;sXAA2hA:;rrrr;,.,;rrrr;XAAAr;<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.62635;1" dur="1.017s" fill="freeze"/></text>
+   <text x="111.36000000000001" y="347.1">    :rXAA2Ar;;rrs;:;:rrr;;r2AAr:<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.64353;1" dur="1.066s" fill="freeze"/></text>
+   <text x="115.38000000000001" y="359.75">     ;sXA22Xr;rrrrrrrrrrr;XAAr;<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.65919;1" dur="1.115s" fill="freeze"/></text>
+   <text x="119.4" y="372.4">      :rXA22As;rsXXXXsr;;X2Ar:<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.67354;1" dur="1.164s" fill="freeze"/></text>
+   <text x="123.42000000000002" y="385.05">       .sXA22AXr;rXXr;;rA2Xs.<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.68673;1" dur="1.213s" fill="freeze"/></text>
+   <text x="127.44000000000001" y="397.70000000000005">        .rXA2hhAXsrrrsXAAXr.<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.69889;1" dur="1.262s" fill="freeze"/></text>
+   <text x="131.46" y="410.35">         .sXA2hMMh22hMMAXs.<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.71014;1" dur="1.311s" fill="freeze"/></text>
+   <text x="119.4" y="423">       .,:sXXA2hMHHHHM2AAXs:,.<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.72059;1" dur="1.360s" fill="freeze"/></text>
+   <text x="107.34" y="435.65000000000003">    .,:rsXXAA2hMMHHMMh2AAXXXsr:,.<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.73031;1" dur="1.409s" fill="freeze"/></text>
+   <text x="99.30000000000001" y="448.3"> .,:rsXXAA22hMMMHHHMMMh22AAXXXsr:,.<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.73937;1" dur="1.458s" fill="freeze"/></text>
+   <text x="99.30000000000001" y="460.95">;rsXXAA22hMMHHHMMMMMHHMMh22AAXXXsr;<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.74784;1" dur="1.507s" fill="freeze"/></text>
+   <text x="99.30000000000001" y="473.6">sXXAA22hMMHHMhhhhhhhhMHHMMh22AAXXXs<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.75578;1" dur="1.556s" fill="freeze"/></text>
+   <text x="99.30000000000001" y="486.25">XXAA2hMMHHMh2AAXXXXXAAhMHHMMh2AAXXX<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.76324;1" dur="1.605s" fill="freeze"/></text>
+  </g>
+  <rect x="45" y="120" width="390" height="42" fill="url(#scan)" opacity=".42"><animate attributeName="y" from="92" to="530" dur="5.4s" repeatCount="indefinite"/></rect>
+  <circle cx="83" cy="230" r="1.6" fill="#67e8f9" opacity=".5"><animate attributeName="opacity" values=".22;.8;.22" dur="3s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;5 -11;0 0" dur="6s" repeatCount="indefinite"/></circle><circle cx="395" cy="176" r="1" fill="#67e8f9" opacity=".5"><animate attributeName="opacity" values=".22;.8;.22" dur="3.7s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;5 -11;0 0" dur="7s" repeatCount="indefinite"/></circle><circle cx="407" cy="435" r="1.6" fill="#67e8f9" opacity=".5"><animate attributeName="opacity" values=".22;.8;.22" dur="4.4s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;5 -11;0 0" dur="8s" repeatCount="indefinite"/></circle><circle cx="70" cy="391" r="1" fill="#67e8f9" opacity=".5"><animate attributeName="opacity" values=".22;.8;.22" dur="5.1s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;5 -11;0 0" dur="9s" repeatCount="indefinite"/></circle><circle cx="367" cy="478" r="1.6" fill="#67e8f9" opacity=".5"><animate attributeName="opacity" values=".22;.8;.22" dur="5.8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;5 -11;0 0" dur="10s" repeatCount="indefinite"/></circle><circle cx="97" cy="468" r="1" fill="#67e8f9" opacity=".5"><animate attributeName="opacity" values=".22;.8;.22" dur="6.5s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;5 -11;0 0" dur="11s" repeatCount="indefinite"/></circle>
+ </g>
+ <text x="58" y="552" font-size="15" fill="#a7b5cd">Wedson-Duraes</text>
+ <g fill="#a7b5cd"><circle cx="521" cy="69" r="5" fill="#a78bfa"/><circle cx="540" cy="69" r="5" fill="#67e8f9"/><circle cx="559" cy="69" r="5" fill="#34d399"/><text x="811" y="76" text-anchor="middle" font-size="18">Perfil no GitHub</text></g>
+ <text x="520" y="180" fill="#67e8f9" font-size="24">Olá, eu sou</text>
+ <text x="516" y="250" fill="#f8fafc" font-family="system-ui, Segoe UI, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">Wedson Durães</text>
+ <g>
+  <text x="520" y="310" textLength="276.91999999999996" lengthAdjust="spacingAndGlyphs" clip-path="url(#type)" fill="#a7b5cd" font-size="20">Bem-vindo ao meu GitHub</text>
+  <rect x="800.92" y="292" width="2" height="22" rx="1" fill="#67e8f9"><animate attributeName="x" values="524.00;536.04;548.08;560.12;572.16;584.20;596.24;608.28;620.32;632.36;644.40;656.44;668.48;680.52;692.56;704.60;716.64;728.68;740.72;752.76;764.80;776.84;788.88;800.92" keyTimes="0.00000;0.04348;0.08696;0.13043;0.17391;0.21739;0.26087;0.30435;0.34783;0.39130;0.43478;0.47826;0.52174;0.56522;0.60870;0.65217;0.69565;0.73913;0.78261;0.82609;0.86957;0.91304;0.95652;1.00000" calcMode="discrete" begin=".35s" dur="1.65s" fill="freeze"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.44;.45;1" calcMode="discrete" dur="1.2s" repeatCount="indefinite"/></rect>
+ </g>
+ <path d="M520 368H1109" stroke="#334565"/>
+ <g font-size="19">
+  <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.78035;1" dur="1.730s" fill="freeze"/>
+  <text x="520" y="419" fill="#34d399">$</text>
+  <text x="548" y="419" fill="#f8fafc">whoami</text>
+ </g>
+ <g font-size="19">
+  <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.81905;1" dur="2.100s" fill="freeze"/>
+  <text x="520" y="462" fill="#a7b5cd">github.com/Wedson-Duraes</text>
+ </g>
+ <g>
+  <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.84362;1" dur="2.430s" fill="freeze"/>
+  <rect x="520" y="501" width="113" height="40" rx="20" fill="#19243e" stroke="#334565"/>
+  <path d="M546 515l-5 6 5 6m7-12 5 6-5 6" fill="none" stroke="#67e8f9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="566" y="526" fill="#f8fafc" font-size="14">GitHub</text>
+ </g>
+</g>
+<rect x=".5" y=".5" width="1179" height="609" rx="31.5" fill="none" stroke="#334565"/>
+</svg>
