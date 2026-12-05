@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wedson-Duraes/Wedson-Duraes/130bae50216f8ed0a2462c8d84cbfcf7cbad4109/assets/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wedson-Duraes/Wedson-Duraes/130bae50216f8ed0a2462c8d84cbfcf7cbad4109/assets/light.svg">
-  <img alt="Olá, eu sou Wedson Durães. Bem-vindo ao meu GitHub." src="https://raw.githubusercontent.com/Wedson-Duraes/Wedson-Duraes/130bae50216f8ed0a2462c8d84cbfcf7cbad4109/assets/dark.svg" width="1180">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wedson-Duraes/Wedson-Duraes/e315dc0c32514407ed61e678a4f0f2ea70c261d2/assets/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wedson-Duraes/Wedson-Duraes/e315dc0c32514407ed61e678a4f0f2ea70c261d2/assets/light.svg">
+  <img alt="Olá, eu sou Wedson Durães. Bem-vindo ao meu GitHub." src="https://raw.githubusercontent.com/Wedson-Duraes/Wedson-Duraes/e315dc0c32514407ed61e678a4f0f2ea70c261d2/assets/dark.svg" width="1180">
 </picture>
 
 <!--
