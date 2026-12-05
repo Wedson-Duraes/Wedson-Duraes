@@ -1,4 +1,8 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light.svg">
+  <img alt="Olá, eu sou Wedson Durães. Bem-vindo ao meu GitHub." src="./assets/dark.svg" width="1180">
+</picture>
 
 <!--
 **Wedson-Duraes/Wedson-Duraes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
